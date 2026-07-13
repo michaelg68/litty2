@@ -1,0 +1,10 @@
+[project]
+name = "litty"
+version = "0.1.0"
+description = "Offline-first SSH and SFTP connection manager"
+requires-python = ">=3.10"
+dependencies = ["PySide6", "paramiko"]
+
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
